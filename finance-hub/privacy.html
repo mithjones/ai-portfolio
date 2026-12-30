@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy – Finance Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a href="./">Finance Hub</a><a href="eula.html">Licence (EULA)</a><a href="privacy.html">Privacy policy</a></nav>
+<h1>Privacy policy</h1>
+<p class="meta">Last updated 30 December 2026</p>
+<h2>Whose data</h2>
+<p>Finance Hub is used by one person only, its developer. The only data it handles is that person's own data from QuickBooks Online companies they own. No data about other people is collected, apart from payee names that already appear in those QuickBooks records.</p>
+<h2>What the app collects from QuickBooks</h2>
+<ul>
+<li>Company name and QuickBooks company ID</li>
+<li>Chart of accounts (names, types and balances)</li>
+<li>Transactions from the last 13 months: date, payee, account, category, amount and memo</li>
+<li>Intuit access and refresh tokens, so the app can stay connected</li>
+</ul>
+<h2>How it is used</h2>
+<p>Only to show the user their balances, transactions and budget, and to change a transaction's category when the user asks. The data is not sold, shared, used for advertising or used to train any model.</p>
+<h2>Where it is stored and how it is protected</h2>
+<ul>
+<li>The app runs on Cloudflare (Pages and a D1 database). The data is not stored in the browser.</li>
+<li>Every request requires a Cloudflare Access sign-in for a single allowed email address, plus an authenticator-app second factor.</li>
+<li>Intuit tokens are encrypted with AES-256-GCM before they are stored. The key is held as a Cloudflare secret, never in the database.</li>
+<li>All traffic uses HTTPS. Changes made through the app are recorded in an audit log.</li>
+</ul>
+<h2>How long it is kept</h2>
+<p>Transactions older than 13 months are removed on each sync. When a QuickBooks company is disconnected, its tokens are revoked with Intuit and all of its data held by the app is deleted.</p>
+<h2>Third parties</h2>
+<p>Intuit (QuickBooks Online) provides the data. Cloudflare hosts the app. No other third parties receive the data.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:mithila.wakista@gmail.com">mithila.wakista@gmail.com</a>.</p>
+<footer>Finance Hub is a private app made by Mith for his own use. Contact: <a href="mailto:mithila.wakista@gmail.com">mithila.wakista@gmail.com</a></footer>
+</main></body></html>
